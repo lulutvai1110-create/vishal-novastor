@@ -1,34 +1,125 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fbfaf6"><meta name="description" content="VISHAL NOVASTORE — apps, games and digital tools created by Vishal.">
-<title>Home | VISHAL NOVASTORE</title><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="vishal-novastore-favicon.png"><link rel="stylesheet" href="styles.css"></head><body>
 
-<header><div class="wrap nav">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbfaf6">
+<meta name="description" content="VISHAL NOVASTORE - Apps, Games and Digital Tools">
+<title>VISHAL NOVASTORE</title>
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+<div class="wrap nav">
 <a class="brand" href="index.html">VISHAL<small>NOVASTORE</small></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu ☰</button>
+<button class="menu-toggle" type="button">Menu ☰</button>
 <nav>
-<a href="index.html" aria-current="page">Home</a>
-<a href="collection.html" >Collection</a>
-<a href="about.html" >About</a>
-<a href="contact.html" >Contact</a>
-</nav></div></header><main>
-<div class="wrap hero"><div><div class="eyebrow">● Independent digital studio</div>
+<a href="index.html">Home</a>
+<a href="collection.html">Collection</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="wrap hero">
+<div>
+<div class="eyebrow">● Independent Digital Studio</div>
 <h1>Discover your<br><span>next favourite.</span></h1>
-<p class="lead">Welcome to VISHAL NOVASTORE — a growing collection of apps, games and useful digital tools, created with curiosity and creativity.</p>
-<div class="buttons"><a class="btn primary" href="collection.html">Explore collection →</a><a class="btn secondary" href="about.html">Our story</a></div></div>
-<div class="hero-card"><div class="eyebrow">Built with creativity</div><div><strong>One place. Many ideas.</strong><p>Explore projects made to be simple, useful and enjoyable.</p></div></div></div>
-<section><div class="wrap"><div class="section-head"><div><div class="eyebrow">Featured projects</div><h2>Made to explore</h2></div><p>Apps · Games · Tools</p></div>
+<p class="lead">Welcome to VISHAL NOVASTORE — Apps, Games and Digital Tools created with creativity.</p>
+<div class="buttons">
+<a class="btn primary" href="collection.html">Explore Collection →</a>
+<a class="btn secondary" href="about.html">Our Story</a>
+</div>
+</div>
+<div class="hero-card">
+<div class="eyebrow">Built with creativity</div>
+<div>
+<strong>One place. Many ideas.</strong>
+<p>Explore projects made to be simple, useful and enjoyable.</p>
+</div>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="eyebrow">Featured Projects</div>
+<h2>Made to Explore</h2>
+</div>
+<p>Apps · Games · Tools</p>
+</div>
+
 <div class="grid">
-<article class="product"><div class="product-top"><div class="app-icon">◉</div><span class="tag">Android app</span></div><h3>VISHAL BROWSER</h3><p>A custom mobile browsing experience with a clean interface and handy tools.</p><span class="status available">Available now</span></article>
-<article class="product"><div class="product-top"><div class="app-icon">✦</div><span class="tag">Photo editor</span></div><h3>VISHAL PHOTO STUDIO</h3><p>A mobile photo editor with filters, adjustments, crop and creative tools.</p><span class="status available">Available now</span></article>
-<article class="product"><div class="product-top"><div class="app-icon">◇</div><span class="tag">Game</span></div><h3>CLUE ROOM: FATEHPUR</h3><p>A cinematic mystery game currently in development.</p><span class="status">Coming soon</span></article>
-</div><div class="buttons"><a class="btn primary" href="collection.html">View all projects →</a></div></div></section>
-</main><footer><div class="wrap footer-inner"><span>© <span id="year"></span> VISHAL NOVASTORE</span><span>Made with creativity · Free access</span></div></footer><script>
-const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('nav');
-if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'Close ✕':'Menu ☰';});}
-document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{nav?.classList.remove('open');toggle?.setAttribute('aria-expanded','false');if(toggle)toggle.textContent='Menu ☰';}));
-const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
-const search=document.getElementById('search'),cards=[...document.querySelectorAll('.product')],filters=[...document.querySelectorAll('.filter')],empty=document.getElementById('empty');let active='all';
-function update(){if(!search)return;let q=search.value.toLowerCase().trim(),shown=0;cards.forEach(c=>{let ok=(active==='all'||c.dataset.type===active)&&c.dataset.name.includes(q);c.style.display=ok?'flex':'none';if(ok)shown++;});if(empty)empty.style.display=shown?'none':'block';}
-filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;update();}));search?.addEventListener('input',update);
-</script></body></html>
+
+<article class="product">
+<div class="product-top">
+<div class="app-icon">◉</div>
+<span class="tag">Android App</span>
+</div>
+<h3>VISHAL BROWSER</h3>
+<p>A custom mobile browsing experience with useful tools.</p>
+<span class="status available">Available Now</span>
+<a class="btn primary" href="VISHAL-BROWSER.apk" download>Download</a>
+</article>
+
+<article class="product">
+<div class="product-top">
+<div class="app-icon">✦</div>
+<span class="tag">Photo Editor</span>
+</div>
+<h3>VISHAL PHOTO STUDIO</h3>
+<p>A mobile photo editor with filters and creative tools.</p>
+<span class="status available">Available Now</span>
+<a class="btn primary" href="VISHAL PHOTO STUDIO_1.apk" download>Download</a>
+</article>
+
+<article class="product">
+<div class="product-top">
+<div class="app-icon">◇</div>
+<span class="tag">Game</span>
+</div>
+<h3>CLUE ROOM: FATEHPUR</h3>
+<p>A cinematic mystery game currently in development.</p>
+<span class="status">Coming Soon</span>
+</article>
+
+<article class="product">
+<div class="product-top">
+<img src="1797087684169.png" alt="THE RUNNER Logo" style="width:70px;height:70px;object-fit:cover;border-radius:16px;">
+<span class="tag">Android Game</span>
+</div>
+<h3>THE RUNNER</h3>
+<p>Run, dodge obstacles, collect coins and beat your high score!</p>
+<span class="status available">Available Now</span>
+<a class="btn primary" href="THE%20RUNNER_1.apk" download>Download APK ↓</a>
+</article>
+
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap footer-inner">
+<span>© 2026 VISHAL NOVASTORE</span>
+<span>Made with creativity · Free access</span>
+</div>
+</footer>
+
+<script>
+const toggle=document.querySelector('.menu-toggle');
+const nav=document.querySelector('nav');
+
+toggle?.addEventListener('click',()=>{
+nav.classList.toggle('open');
+});
+
+</script>
+</body>
+</html>
